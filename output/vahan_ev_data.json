@@ -1,0 +1,3446 @@
+# 1. Andaman & Nicobar
+node scraper.js --states "Andaman & Nicobar" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Andaman & Nicobar" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Andaman & Nicobar" --years "2021,2022,2023,2024,2025,2026"
+
+# 2. Andhra Pradesh
+node scraper.js --states "Andhra Pradesh" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Andhra Pradesh" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Andhra Pradesh" --years "2021,2022,2023,2024,2025,2026"
+
+# 3. Arunachal Pradesh
+node scraper.js --states "Arunachal Pradesh" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Arunachal Pradesh" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Arunachal Pradesh" --years "2021,2022,2023,2024,2025,2026"
+
+
+
+
+
+
+
+# 4. Assam
+node scraper.js --states "Assam" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Assam" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Assam" --years "2021,2022,2023,2024,2025,2026"
+
+# 5. Bihar
+
+
+
+node scraper.js --states "Bihar" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Bihar" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Bihar" --years "2021,2022,2023,2024,2025,2026"
+
+# 6. Chandigarh
+
+
+node scraper.js --states "Chandigarh" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Chandigarh" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Chandigarh" --years "2021,2022,2023,2024,2025,2026"
+
+# 7. Chhattisgarh
+node scraper.js --states "Chhattisgarh" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Chhattisgarh" --years "2015,2016,2017,2018,2019,2020"
+
+node scraper.js --states "Chhattisgarh" --years "2021,2022,2023,2024,2025,2026"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# 8. Dadra and Nagar Haveli and Daman and Diu (Using "Dadra")
+node scraper.js --states "Dadra" --years "2010,2011,2012,2013,2014"
+
+node scraper.js --states "Dadra" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Dadra" --years "2021,2022,2023,2024,2025,2026"
+# 9. Delhi
+node scraper.js --states "Delhi" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Delhi" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Delhi" --years "2021,2022,2023,2024,2025,2026"
+
+# 10. Goa
+node scraper.js --states "Goa" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Goa" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Goa" --years "2021,2022,2023,2024,2025,2026"
+
+
+
+
+
+# 11. Gujarat
+node scraper.js --states "Gujarat" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Gujarat" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Gujarat" --years "2021,2022,2023,2024,2025,2026"
+
+
+
+
+
+
+# 12. Haryana  st
+node scraper.js --states "Haryana" --years "2010,2011,2012,2013,2014"
+
+node scraper.js --states "Haryana" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Haryana" --years "2021,2022,2023,2024,2025,2026"
+
+
+
+
+
+
+# 13. Himachal Pradesh
+node scraper.js --states "Himachal Pradesh" --years "2010,2011,2012,2013,2014"
+
+
+node scraper.js --states "Himachal Pradesh" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Himachal Pradesh" --years "2021,2022,2023,2024,2025,2026"
+
+# 14. Jammu and Kashmir (Using "Jammu")
+node scraper.js --states "Jammu" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Jammu" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Jammu" --years "2021,2022,2023,2024,2025,2026"
+
+
+
+
+# 15. Jharkhand
+node scraper.js --states "Jharkhand" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Jharkhand" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Jharkhand" --years "2021,2022,2023,2024,2025,2026"
+
+
+
+
+# 16. Karnataka
+node scraper.js --states "Karnataka" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Karnataka" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Karnataka" --years "2021,2022,2023,2024,2025,2026"
+# 17. Kerala
+node scraper.js --states "Kerala" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Kerala" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Kerala" --years "2021,2022,2023,2024,2025,2026"
+
+# 18. Ladakh
+node scraper.js --states "Ladakh" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Ladakh" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Ladakh" --years "2021,2022,2023,2024,2025,2026"
+
+# 19. Lakshadweep
+node scraper.js --states "Lakshadweep" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Lakshadweep" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Lakshadweep" --years "2021,2022,2023,2024,2025,2026"
+
+
+
+
+
+
+# 20. Madhya Pradesh
+node scraper.js --states "Madhya Pradesh" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Madhya Pradesh" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Madhya Pradesh" --years "2021,2022,2023,2024,2025,2026"
+
+
+# 22. Manipur
+node scraper.js --states "Manipur" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Manipur" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Manipur" --years "2021,2022,2023,2024,2025,2026"
+
+# 23. Meghalaya
+node scraper.js --states "Meghalaya" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Meghalaya" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Meghalaya" --years "2021,2022,2023,2024,2025,2026"
+
+
+
+
+
+# 21. Maharashtra
+node scraper.js --states "Maharashtra" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Maharashtra" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Maharashtra" --years "2021,2022,2023,2024,2025,2026"
+
+
+
+
+
+
+
+# 24. Mizoram
+node scraper.js --states "Mizoram" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Mizoram" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Mizoram" --years "2021,2022,2023,2024,2025,2026"
+
+# 25. Nagaland
+node scraper.js --states "Nagaland" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Nagaland" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Nagaland" --years "2021,2022,2023,2024,2025,2026"
+
+# 26. Odisha
+node scraper.js --states "Odisha" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Odisha" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Odisha" --years "2021,2022,2023,2024,2025,2026"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# 27. Puducherry
+node scraper.js --states "Puducherry" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Puducherry" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Puducherry" --years "2021,2022,2023,2024,2025,2026"
+
+# 28. Punjab
+node scraper.js --states "Punjab" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Punjab" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Punjab" --years "2021,2022,2023,2024,2025,2026"
+
+# 29. Rajasthan
+node scraper.js --states "Rajasthan" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Rajasthan" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Rajasthan" --years "2021,2022,2023,2024,2025,2026"
+
+# 30. Sikkim
+node scraper.js --states "Sikkim" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Sikkim" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Sikkim" --years "2021,2022,2023,2024,2025,2026"
+
+# 31. Tamil Nadu
+node scraper.js --states "Tamil Nadu" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Tamil Nadu" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Tamil Nadu" --years "2021,2022,2023,2024,2025,2026"
+
+# 32. Telangana
+node scraper.js --states "Telangana" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Telangana" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Telangana" --years "2021,2022,2023,2024,2025,2026"
+
+# 33. Tripura
+node scraper.js --states "Tripura" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Tripura" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Tripura" --years "2021,2022,2023,2024,2025,2026"
+
+# 34. Uttar Pradesh
+node scraper.js --states "Uttar Pradesh" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Uttar Pradesh" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Uttar Pradesh" --years "2021,2022,2023,2024,2025,2026"
+
+# 35. Uttarakhand
+node scraper.js --states "Uttarakhand" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "Uttarakhand" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "Uttarakhand" --years "2021,2022,2023,2024,2025,2026"
+
+# 36. West Bengal
+node scraper.js --states "West Bengal" --years "2010,2011,2012,2013,2014"
+node scraper.js --states "West Bengal" --years "2015,2016,2017,2018,2019,2020"
+node scraper.js --states "West Bengal" --years "2021,2022,2023,2024,2025,2026"
+
+
+[
+  {
+    "scrapedAt": "2026-03-19T15:52:22.416Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-CNG/BIO-GAS",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.416Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-DIESEL(B100)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.418Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-METHANE",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.433Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "CNG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.433Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL",
+    "count": 676
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.434Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.434Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DI-METHYL ETHER",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.434Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/BIO CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.434Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.434Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.434Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ELECTRIC(BOV)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.435Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.435Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(BIO-DIESEL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.435Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(ETHANOL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.435Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FUEL CELL HYDROGEN",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.435Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HCNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.435Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HYDROGEN(ICE)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.436Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.436Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LPG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.436Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.436Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "NOT APPLICABLE",
+    "count": 1
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.436Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL",
+    "count": 6785
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.436Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/CNG",
+    "count": 1
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.436Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.437Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.437Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.437Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/LPG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.437Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.437Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.437Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.438Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/LPG",
+    "count": 3
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.438Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.438Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PLUG-IN HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.438Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PURE EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.438Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "SOLAR",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:22.438Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2010",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "STRONG HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.688Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-CNG/BIO-GAS",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.688Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-DIESEL(B100)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.690Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-METHANE",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.690Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "CNG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.710Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL",
+    "count": 613
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.710Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.711Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DI-METHYL ETHER",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.711Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/BIO CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.711Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.711Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.711Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ELECTRIC(BOV)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.712Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.712Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(BIO-DIESEL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.712Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(ETHANOL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.712Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FUEL CELL HYDROGEN",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.712Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HCNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.713Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HYDROGEN(ICE)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.714Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.714Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LPG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.714Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.714Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "NOT APPLICABLE",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.714Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL",
+    "count": 6529
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.714Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/CNG",
+    "count": 1
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.714Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.715Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.715Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.715Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/LPG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.715Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.715Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.716Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.716Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/LPG",
+    "count": 3
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.716Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.716Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PLUG-IN HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.716Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PURE EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.717Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "SOLAR",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:52:49.717Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2011",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "STRONG HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.949Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-CNG/BIO-GAS",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.949Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-DIESEL(B100)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.952Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-METHANE",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.952Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "CNG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.953Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL",
+    "count": 816
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.953Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.953Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DI-METHYL ETHER",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.953Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/BIO CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.953Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.954Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.954Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ELECTRIC(BOV)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.954Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.955Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(BIO-DIESEL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.955Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(ETHANOL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.955Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FUEL CELL HYDROGEN",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.955Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HCNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.955Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HYDROGEN(ICE)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.955Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.956Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LPG ONLY",
+    "count": 1
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.956Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.956Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "NOT APPLICABLE",
+    "count": 1
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.956Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL",
+    "count": 7591
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.956Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.956Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.957Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.957Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.957Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/LPG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.957Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.957Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.958Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.958Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/LPG",
+    "count": 1
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.958Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.958Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PLUG-IN HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.958Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PURE EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.959Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "SOLAR",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:16.959Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2012",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "STRONG HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.155Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-CNG/BIO-GAS",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.155Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-DIESEL(B100)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.158Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-METHANE",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.158Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "CNG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.159Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL",
+    "count": 896
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.159Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.159Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DI-METHYL ETHER",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.159Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/BIO CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.160Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.160Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.160Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ELECTRIC(BOV)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.160Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.161Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(BIO-DIESEL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.161Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(ETHANOL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.161Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FUEL CELL HYDROGEN",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.161Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HCNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.161Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HYDROGEN(ICE)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.161Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.162Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LPG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.162Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.162Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "NOT APPLICABLE",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.162Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL",
+    "count": 7192
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.162Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.162Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.163Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.163Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.163Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/LPG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.163Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.163Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.164Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.164Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/LPG",
+    "count": 3
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.164Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.164Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PLUG-IN HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.164Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PURE EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.164Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "SOLAR",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:53:44.165Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2013",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "STRONG HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.408Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-CNG/BIO-GAS",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.409Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-DIESEL(B100)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.412Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-METHANE",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.412Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "CNG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.413Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL",
+    "count": 860
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.413Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.413Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DI-METHYL ETHER",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.413Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/BIO CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.413Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.414Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.414Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ELECTRIC(BOV)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.414Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.414Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(BIO-DIESEL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.414Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(ETHANOL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.415Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FUEL CELL HYDROGEN",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.415Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HCNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.416Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HYDROGEN(ICE)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.416Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.416Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LPG ONLY",
+    "count": 2
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.416Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.417Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "NOT APPLICABLE",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.417Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL",
+    "count": 7560
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.417Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.417Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.418Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.418Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.418Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/LPG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.418Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.419Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.419Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.419Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/LPG",
+    "count": 1
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.419Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.419Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PLUG-IN HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.420Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PURE EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.420Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "SOLAR",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:54:11.420Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2014",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "STRONG HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.024Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-CNG/BIO-GAS",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.025Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-DIESEL(B100)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.033Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-METHANE",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.051Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "CNG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.052Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL",
+    "count": 768
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.053Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.053Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DI-METHYL ETHER",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.054Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/BIO CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.055Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.056Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.057Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ELECTRIC(BOV)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.057Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.058Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(BIO-DIESEL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.059Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(ETHANOL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.059Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FUEL CELL HYDROGEN",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.060Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HCNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.061Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HYDROGEN(ICE)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.062Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.062Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LPG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.063Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.064Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "NOT APPLICABLE",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.066Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL",
+    "count": 7672
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.067Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.067Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.068Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.068Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.069Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/LPG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.069Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.069Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.069Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.070Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/LPG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.070Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.070Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PLUG-IN HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.071Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PURE EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.071Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "SOLAR",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:56:33.072Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2015",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "STRONG HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.335Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-CNG/BIO-GAS",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.336Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-DIESEL(B100)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.337Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-METHANE",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.349Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "CNG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.349Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL",
+    "count": 829
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.350Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL/HYBRID",
+    "count": 1
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.350Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DI-METHYL ETHER",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.350Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/BIO CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.351Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.351Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.351Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ELECTRIC(BOV)",
+    "count": 1
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.352Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.352Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(BIO-DIESEL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.352Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(ETHANOL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.353Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FUEL CELL HYDROGEN",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.353Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HCNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.354Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HYDROGEN(ICE)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.354Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.355Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LPG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.356Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.356Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "NOT APPLICABLE",
+    "count": 6
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.356Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL",
+    "count": 8618
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.357Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.357Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.358Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.358Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.358Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/LPG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.359Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.359Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.359Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.360Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/LPG",
+    "count": 1
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.360Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.360Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PLUG-IN HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.361Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PURE EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.361Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "SOLAR",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:00.361Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2016",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "STRONG HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.593Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-CNG/BIO-GAS",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.593Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-DIESEL(B100)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.614Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-METHANE",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.622Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "CNG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.638Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL",
+    "count": 1067
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.638Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL/HYBRID",
+    "count": 1
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.639Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DI-METHYL ETHER",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.639Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/BIO CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.640Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.640Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.640Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ELECTRIC(BOV)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.640Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.641Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(BIO-DIESEL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.641Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(ETHANOL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.641Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FUEL CELL HYDROGEN",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.642Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HCNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.643Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HYDROGEN(ICE)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.643Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.643Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LPG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.644Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.644Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "NOT APPLICABLE",
+    "count": 8
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.644Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL",
+    "count": 8893
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.644Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.645Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.645Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.646Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.646Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/LPG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.646Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.647Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.647Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.647Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/LPG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.648Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.649Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PLUG-IN HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.649Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PURE EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.650Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "SOLAR",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:27.650Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2017",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "STRONG HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.881Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-CNG/BIO-GAS",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.882Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-DIESEL(B100)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.883Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-METHANE",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.883Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "CNG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.884Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL",
+    "count": 953
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.884Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.884Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DI-METHYL ETHER",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.884Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/BIO CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.885Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.885Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.885Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ELECTRIC(BOV)",
+    "count": 20
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.886Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.886Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(BIO-DIESEL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.886Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(ETHANOL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.887Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FUEL CELL HYDROGEN",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.887Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HCNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.888Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HYDROGEN(ICE)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.888Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.888Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LPG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.889Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.889Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "NOT APPLICABLE",
+    "count": 7
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.889Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL",
+    "count": 9136
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.890Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.890Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.890Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.890Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.891Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/LPG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.891Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.891Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.892Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.892Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/LPG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.893Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.893Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PLUG-IN HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.893Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PURE EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.894Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "SOLAR",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:57:54.894Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2018",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "STRONG HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.120Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-CNG/BIO-GAS",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.121Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-DIESEL(B100)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.125Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-METHANE",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.126Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "CNG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.126Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL",
+    "count": 613
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.127Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL/HYBRID",
+    "count": 1
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.128Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DI-METHYL ETHER",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.129Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/BIO CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.130Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.130Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.131Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ELECTRIC(BOV)",
+    "count": 2
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.131Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.132Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(BIO-DIESEL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.132Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(ETHANOL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.133Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FUEL CELL HYDROGEN",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.133Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HCNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.134Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HYDROGEN(ICE)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.134Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.134Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LPG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.135Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.136Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "NOT APPLICABLE",
+    "count": 38
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.136Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL",
+    "count": 8468
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.136Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/CNG",
+    "count": 1
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.137Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.137Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.137Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.138Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/LPG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.138Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.139Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.139Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.140Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/LPG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.141Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.142Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PLUG-IN HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.142Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PURE EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.143Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "SOLAR",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:22.143Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2019",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "STRONG HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.378Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-CNG/BIO-GAS",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.379Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-DIESEL(B100)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.382Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "BIO-METHANE",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.382Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "CNG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.382Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL",
+    "count": 385
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.383Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DIESEL/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.384Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DI-METHYL ETHER",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.384Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/BIO CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.385Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.385Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "DUAL DIESEL/LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.385Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ELECTRIC(BOV)",
+    "count": 36
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.386Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.387Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(BIO-DIESEL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.387Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FLEX-FUEL(ETHANOL)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.387Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "FUEL CELL HYDROGEN",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.388Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HCNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.388Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "HYDROGEN(ICE)",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.389Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.389Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "LPG ONLY",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.389Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.390Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "NOT APPLICABLE",
+    "count": 1
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.391Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL",
+    "count": 5776
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.391Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.392Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.393Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.393Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.394Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL(E20)/LPG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.395Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/ETHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.395Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID",
+    "count": 20
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.396Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/HYBRID/CNG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.396Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/LPG",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.397Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PETROL/METHANOL",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.397Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PLUG-IN HYBRID EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.398Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "PURE EV",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.399Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "SOLAR",
+    "count": 0
+  },
+  {
+    "scrapedAt": "2026-03-19T15:58:49.399Z",
+    "state": "Andaman & Nicobar Island(3)",
+    "year": "2020",
+    "rtoName": "PORT BLAIR DTO",
+    "fuelType": "STRONG HYBRID EV",
+    "count": 0
+  }
+]

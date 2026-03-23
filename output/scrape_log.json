@@ -1,0 +1,17 @@
+{
+  "startedAt": "2026-03-22T20:34:00.143Z",
+  "finishedAt": "2026-03-22T22:03:54.187Z",
+  "totalRecords": 12528,
+  "statesScraped": [
+    "Maharashtra(59)"
+  ],
+  "statesFailed": [],
+  "errors": [
+    {
+      "state": "Maharashtra(59)",
+      "year": "2026",
+      "attempt": 1,
+      "error": "Dropdown #j_idt41 not found on page"
+    }
+  ]
+}
